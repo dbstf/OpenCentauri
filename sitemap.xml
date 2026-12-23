@@ -61,6 +61,9 @@
         <loc>https://docs.opencentauri.cc/hardware/CC2/documentation/</loc>
       </url>
       <url>
+        <loc>https://docs.opencentauri.cc/hardware/CC2/fel-uart-setup/</loc>
+      </url>
+      <url>
         <loc>https://docs.opencentauri.cc/hardware/CC2/mainboard/</loc>
       </url>
       <url>
@@ -76,6 +79,9 @@
         <loc>https://docs.opencentauri.cc/klipper-conversion/cosmos/ams/</loc>
       </url>
       <url>
+        <loc>https://docs.opencentauri.cc/klipper-conversion/cosmos/cosmos-addons/</loc>
+      </url>
+      <url>
         <loc>https://docs.opencentauri.cc/klipper-conversion/cosmos/cosmos/</loc>
       </url>
       <url>
@@ -85,10 +91,19 @@
         <loc>https://docs.opencentauri.cc/klipper-conversion/cosmos/install/</loc>
       </url>
       <url>
+        <loc>https://docs.opencentauri.cc/klipper-conversion/cosmos/octoeverywhere/</loc>
+      </url>
+      <url>
+        <loc>https://docs.opencentauri.cc/klipper-conversion/cosmos/orca-plugins/</loc>
+      </url>
+      <url>
         <loc>https://docs.opencentauri.cc/klipper-conversion/cosmos/troubleshooting/</loc>
       </url>
       <url>
         <loc>https://docs.opencentauri.cc/klipper-conversion/cosmos/troubleshooting/bed/</loc>
+      </url>
+      <url>
+        <loc>https://docs.opencentauri.cc/klipper-conversion/cosmos/troubleshooting/c2-emmc/</loc>
       </url>
       <url>
         <loc>https://docs.opencentauri.cc/klipper-conversion/cosmos/troubleshooting/canvas/</loc>
